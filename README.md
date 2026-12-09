@@ -49,3 +49,6 @@ Mode default musik sekarang DansTune. Klik Hubungkan DansTune, izinkan koneksi d
 
 ## Pilihan tampilan
 Klik Liquid Glass di area atas game untuk mengaktifkan atau menonaktifkan efek kaca. Pilihan tersimpan di browser. Tema standar adalah default; tidak mengubah sesi musik atau game.
+
+## Remi JQKA
+Varian khusus 16 kartu: empat pemain, masing-masing empat kartu; setiap putaran semua mengirim satu kartu ke pemain berikutnya secara serentak. J,Q,K,As sebunga menang; setelah 40 putaran, jumlah kartu sebunga tertinggi menang. Mode bot: satu manusia + tiga bot. Room: dua manusia + dua bot, PeerJS seperti UNO. Host mengirim hanya kartu milik penerima dan status pilihan selama permainan; kartu dibuka setelah selesai. Gratis tanpa taruhan.
