@@ -24,3 +24,7 @@ Sintaks JS diperiksa dengan Node. Smoke test Chromium menggunakan HTML/CSS/JS ya
 
 ## Ubah desain
 `style.css`: variabel warna di :root. `index.html`: nama brand, metadata, layout. `games.js`: logika permainan. `app.js`: profil, skor, room, pemutar musik. `api/search.js`: API pencarian YouTube server-side.
+
+
+### Snake tanpa dinding
+Ular yang melewati tepi arena akan muncul di sisi berlawanan (wrap-around). Tabrakan dengan tubuh sendiri tetap mengakhiri permainan.
