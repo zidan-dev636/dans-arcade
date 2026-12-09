@@ -33,3 +33,12 @@ Ular yang melewati tepi arena akan muncul di sisi berlawanan (wrap-around). Tabr
 - Poker Texas Hold’em: mode latihan heads-up melawan satu bot, fixed-limit sederhana (satu bet per street tanpa re-raise), chip virtual gratis tanpa nilai uang, check/bet/call/fold, penilaian lima kartu terbaik dari tujuh kartu, dan statistik hand selama sesi.
 - Remi Cangkulan: satu pemain melawan tiga bot, tujuh kartu awal, mengikuti bunga, mencangkul hingga bunga cocok, mengambil kartu meja jika deck habis, pemenang putaran membuka putaran baru. Versi ini berakhir saat pemain pertama menghabiskan kartu. Referensi aturan: https://indoboardgames.com/cara-main/cangkulan (variasi akhir permainan dijelaskan di dalam game).
 - Kedua game dapat dimainkan tanpa API key atau koneksi multiplayer. Skor game kartu tidak masuk papan peringkat arcade.
+
+### Multiplayer Poker dan Remi Cangkulan
+
+- Buka game Poker atau Cangkulan, pilih **Main dengan Teman**, lalu pilih **Buat Room**. Bagikan kode room. Teman memilih game yang sama, memasukkan kode, lalu klik **Gabung**.
+- Poker: dua pemain manusia, fixed-limit sederhana, tanpa re-raise. Chip virtual gratis, tidak bernilai uang. Host memulai hand berikutnya.
+- Cangkulan: dua pemain manusia dan dua bot; host memulai permainan berikutnya. Ikuti bunga kartu, atau cangkul jika tidak memiliki kartu yang cocok.
+- **Lawan Bot** tetap tersedia. **Keluar Room** mengakhiri koneksi dan kembali ke mode bot.
+- Room menggunakan PeerJS yang sama dengan UNO. Internet diperlukan, dan koneksi dapat gagal pada jaringan dengan NAT/firewall ketat. Tidak perlu API key tambahan. Host mengatur deck, giliran, dan validasi aksi; perangkat tamu hanya menerima kartu sendiri dan informasi meja. Host tetap harus dipercaya karena deck disimpan pada perangkat host. Tidak ada pemulihan sesi setelah putus koneksi.
+- Pengujian lokal: 150 simulasi aturan Poker, 150 simulasi Cangkulan, pemeriksaan sintaks JavaScript. Koneksi PeerJS antar perangkat belum diuji secara langsung.
