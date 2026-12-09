@@ -28,3 +28,8 @@ Sintaks JS diperiksa dengan Node. Smoke test Chromium menggunakan HTML/CSS/JS ya
 
 ### Snake tanpa dinding
 Ular yang melewati tepi arena akan muncul di sisi berlawanan (wrap-around). Tabrakan dengan tubuh sendiri tetap mengakhiri permainan.
+
+## Game kartu tambahan
+- Poker Texas Hold’em: mode latihan heads-up melawan satu bot, fixed-limit sederhana (satu bet per street tanpa re-raise), chip virtual gratis tanpa nilai uang, check/bet/call/fold, penilaian lima kartu terbaik dari tujuh kartu, dan statistik hand selama sesi.
+- Remi Cangkulan: satu pemain melawan tiga bot, tujuh kartu awal, mengikuti bunga, mencangkul hingga bunga cocok, mengambil kartu meja jika deck habis, pemenang putaran membuka putaran baru. Versi ini berakhir saat pemain pertama menghabiskan kartu. Referensi aturan: https://indoboardgames.com/cara-main/cangkulan (variasi akhir permainan dijelaskan di dalam game).
+- Kedua game dapat dimainkan tanpa API key atau koneksi multiplayer. Skor game kartu tidak masuk papan peringkat arcade.
