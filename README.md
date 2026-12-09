@@ -1,0 +1,26 @@
+# Dans Arcade
+Portal mini-game berbahasa Indonesia dengan dark mode, aksen sky blue, dan pemutar YouTube. Dibangun dari awal dengan HTML, CSS, JavaScript tanpa framework.
+
+## Jalankan lokal
+Ekstrak ZIP. Buka terminal di folder berisi index.html, lalu jalankan `python -m http.server 8000` (Python 3). Buka http://localhost:8000. Game tidak membutuhkan paket npm atau database. YouTube dan room memerlukan koneksi internet. Pencarian YouTube internal hanya tersedia jika endpoint API dijalankan.
+
+## Deploy ke Vercel
+1. Unggah isi folder proyek ke repository GitHub.
+2. Import repository pada Vercel, pilih Framework Preset **Other**.
+3. Biarkan Build Command dan Output Directory default/kosong. Root Directory adalah folder yang berisi index.html dan api/.
+4. Untuk pencarian musik, aktifkan YouTube Data API v3 pada Google Cloud, buat API key, batasi key untuk YouTube Data API v3, lalu di Vercel > Settings > Environment Variables tambahkan `YOUTUBE_API_KEY`. Redeploy. Jangan masukkan key ke JavaScript frontend.
+5. Deploy. Tanpa API key, tempel URL video YouTube langsung untuk pemutar, atau buka pencarian YouTube eksternal. Hanya video yang diizinkan di-embed yang bisa diputar. Pemutar resmi YouTube tetap terlihat.
+
+## Fitur
+- Dino Runner, Snake, Block Blast (klik/drag), Catur (bot, dua pemain lokal, room), UNO (bot dan room dua pemain dengan aturan sederhana).
+- Nama pemain, skor terbaik dan papan peringkat lokal melalui localStorage. Tidak ada leaderboard global atau akun cloud.
+- Room dua pemain menggunakan PeerJS CDN dan layanan signaling publik. Kedua pemain membuka game yang sama; satu membuat room lalu teman memasukkan kode. Koneksi bergantung pada jaringan/WebRTC; layanan ini belum diuji end-to-end. Room bersifat sementara, bukan server kompetitif dan state dipercaya dari lawan. Tidak untuk pertandingan resmi.
+- YouTube IFrame API, kontrol play/pause, volume, seek, repeat, previous/next dari hasil pencarian.
+- Responsif, kontrol keyboard/touch, layar penuh (jika didukung browser).
+- Catur: skak/skakmat, stalemate, rokade, en passant, promosi, aturan 50 langkah; belum mendukung klaim pengulangan tiga kali. UNO versi dua pemain: tidak ada challenge +4 atau pilihan memainkan kartu yang baru ditarik; setelah menarik kartu giliran berpindah.
+
+## Pengujian
+Sintaks JS diperiksa dengan Node. Smoke test Chromium menggunakan HTML/CSS/JS yang disisipkan dari sumber lokal: navigasi dan aksi dasar kelima game, profil, papan peringkat, viewport 390px. Pengujian chess perft awal: 20, 400, 8902 langkah pada kedalaman 1–3. Integrasi YouTube, PeerJS dan deployment Vercel belum diuji langsung karena jaringan lingkungan pengujian dibatasi. Storage persisten pada origin HTTP tidak diuji di smoke test inline.
+
+## Ubah desain
+`style.css`: variabel warna di :root. `index.html`: nama brand, metadata, layout. `games.js`: logika permainan. `app.js`: profil, skor, room, pemutar musik. `api/search.js`: API pencarian YouTube server-side.
