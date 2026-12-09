@@ -45,3 +45,7 @@ Ular yang melewati tepi arena akan muncul di sisi berlawanan (wrap-around). Tabr
 
 ## Integrasi DansTune
 Mode default musik sekarang DansTune. Klik Hubungkan DansTune, izinkan koneksi di popup DansTune, lalu masuk atau gunakan mode tamu. Pemutaran tetap berlangsung di DansTune; Arcade mengirim kontrol dan menampilkan metadata melalui postMessage. Instal `arcade-bridge.js` dan tag script yang dijelaskan pada paket patch DansTune terpisah terlebih dahulu. Jika Arcade menggunakan domain non-den-zidan.com, tambahkan origin HTTPS Arcade ke daftar izin pada bridge. Jendela DansTune perlu tetap terbuka; autoplay mungkin memerlukan klik langsung pada player DansTune. Mode YouTube lokal sebelumnya tetap tersedia sebagai alternatif. Tidak ada token akun atau API key DansTune yang dikirim ke Arcade. Integrasi live antar-domain belum diuji.
+
+
+## Pilihan tampilan
+Klik Liquid Glass di area atas game untuk mengaktifkan atau menonaktifkan efek kaca. Pilihan tersimpan di browser. Tema standar adalah default; tidak mengubah sesi musik atau game.
