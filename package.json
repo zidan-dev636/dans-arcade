@@ -1,1 +1,9 @@
-{"name":"dans-arcade","version":"1.0.0","private":true,"scripts":{"start":"npx --yes serve .","check":"node --check games.js && node --check app.js && node --check api/search.js"}}
+{
+  "name": "dans-arcade",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "start": "npx --yes serve .",
+    "check": "node --check games.js && node --check cards.js && node --check card-rooms.js && node --check jqka.js && node --check app.js && node --check visual-style.js"
+  }
+}
