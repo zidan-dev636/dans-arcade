@@ -1,4 +1,4 @@
-GAMES.push({id:'ulartangga',icon:'🪜',name:'Ular Tangga',title:'Ular Tangga',desc:'Lempar dadu, naiki tangga, hindari ular. Lawan bot atau teman, siapa duluan sampai 100.'});
+GAMES.push({id:'ulartangga',icon:'🎲',name:'Ular Tangga',title:'Ular Tangga',desc:'Lempar dadu, naiki tangga, hindari ular. Lawan bot atau teman, siapa duluan sampai 100.'});
 
 const UT_LADDERS={2:38,4:14,9:31,21:42,28:84,36:44,51:67,71:91,80:100};
 const UT_SNAKES={16:6,47:26,49:11,56:53,62:19,64:60,87:24,93:73,95:75,98:78};
@@ -31,8 +31,8 @@ function utBoard(opts){
       if(UT_SNAKES[n])c.classList.add('snake');
       if(n===100)c.classList.add('finish');
       c.append(el('span','ut-num',String(n)));
-      if(UT_LADDERS[n])c.append(el('span','ut-mark','🪜'+UT_LADDERS[n]));
-      if(UT_SNAKES[n])c.append(el('span','ut-mark','🐍'+UT_SNAKES[n]));
+      if(UT_LADDERS[n])c.append(el('span','ut-mark','↗'+UT_LADDERS[n]));
+      if(UT_SNAKES[n])c.append(el('span','ut-mark','↘'+UT_SNAKES[n]));
       if(n===100)c.append(el('span','ut-mark','🏆'));
       const pawns=el('span','ut-pawns');
       c.append(pawns);
