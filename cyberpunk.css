@@ -81,6 +81,7 @@ h1,h2,.tabs button,.scores b,.primary{font-family:Orbitron,Rajdhani,Inter,sans-s
 .tabs button{background:linear-gradient(155deg,#22103d,#150a24);border-color:#5b2a86;color:#d8bfff;font-size:12px;letter-spacing:.03em;text-transform:uppercase;padding:14px 5px;min-height:52px}
 .tabs button:hover{color:#fff;border-color:var(--pink)}
 .tabs button.active{background:var(--grad);color:#fff;border-color:#ffb3e2;box-shadow:0 0 24px #ff2ea666,inset 0 1px 0 #ffffff66}
+.tab-icon{font-size:20px;line-height:1}
 
 /* Game stage: plain radial so boards stay readable, grid lives on body only */
 .game-header h2{text-transform:uppercase}
