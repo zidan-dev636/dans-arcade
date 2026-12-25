@@ -11,8 +11,8 @@ Ekstrak ZIP. Buka terminal di folder berisi index.html, lalu jalankan `python -m
 4. Deploy. Tidak ada API key atau environment variable yang dibutuhkan.
 
 ## Fitur
-- Dino Runner, Snake, Block Blast (klik/drag), Catur (bot, dua pemain lokal, room), UNO (bot dan room dua pemain dengan aturan sederhana), Poker, Remi Cangkulan, Remi JQKA, Ular Tangga (lawan bot).
-- Nama pemain wajib diisi, tampil di Top Skor, skor direset setiap bulan dan tersimpan lokal melalui localStorage. Tidak ada leaderboard global atau akun cloud.
+- Dino Runner, Snake, Block Blast (klik/drag), Catur (bot, dua pemain lokal, room), UNO (bot dan room dua pemain dengan aturan sederhana), Poker, Remi Cangkulan, Remi JQKA, Ular Tangga (lawan bot atau teman lewat room).
+- Nama pemain wajib diisi dan tampil di Top Skor online (gabungan semua pemain, database Neon lewat /api/scores, env DATABASE_URL di Vercel). Skor direset setiap bulan; salinan lokal tetap disimpan di localStorage sebagai cadangan.
 - Room dua pemain menggunakan PeerJS CDN dan layanan signaling publik. Kedua pemain membuka game yang sama; satu membuat room lalu teman memasukkan kode. Koneksi bergantung pada jaringan/WebRTC; layanan ini belum diuji end-to-end. Room bersifat sementara, bukan server kompetitif dan state dipercaya dari lawan. Tidak untuk pertandingan resmi.
 - Responsif, kontrol keyboard/touch, layar penuh (jika didukung browser).
 - Catur: skak/skakmat, stalemate, rokade, en passant, promosi, aturan 50 langkah; belum mendukung klaim pengulangan tiga kali. UNO versi dua pemain: tidak ada challenge +4 atau pilihan memainkan kartu yang baru ditarik; setelah menarik kartu giliran berpindah.
