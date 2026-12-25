@@ -144,6 +144,8 @@ dialog::backdrop{background:#07030fd9}
 .modal-input{background:#0b0418;border-color:#6d3296;border-radius:6px;font-size:16px;min-height:44px}
 .rank-row{border-bottom-color:#4c2568;font-size:15px}
 .rank-row b{color:var(--pink-soft)}
+.rank-row.me{color:var(--pink-soft);font-weight:700}
+.form-error{color:#ff8fb8;font-size:14px;margin:8px 0 0}
 #toast{background:#2a1150;border-color:var(--pink);color:#fff;border-radius:6px;font-size:15px}
 .stage:fullscreen{background:#0d0519}
 
