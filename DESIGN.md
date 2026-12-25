@@ -49,7 +49,7 @@ Audit anti-slop mode AFTER ada di `anti-slop/audit-001-2026-12-25.md`.
 - **Liquid Glass**: efek kaca pilihan pengguna, blur dibatasi ke panel game dan dialog saja. Permukaan lain solid supaya teks tetap kontras.
 - **Logo**: aset `dans-arcade-logo-cyberpunk.svg` dan `dans-arcade-icon-cyberpunk.svg` adalah versi ungu-pink asli dari logo lama, bukan filter CSS, supaya warnanya pasti di semua browser.
 - **Tanpa eyebrow dan badge**: label kecil di atas judul dan kapsul status dihapus. Nama game di tab dan judul sudah cukup memberi konteks.
-- **Copy spesifik**: judul dan footer menyebut isi sebenarnya, delapan game dan room dua pemain, bukan frasa portal game generik.
+- **Copy spesifik**: judul dan footer menyebut isi sebenarnya, sembilan game dan room dua pemain, bukan frasa portal game generik.
 - **Target sentuh 44px**: semua tombol, switch, dan kartu di HP memenuhi minimum tap target, termasuk kartu UNO dan Remi selebar 44px.
 
 ## Yang tidak boleh kembali

@@ -4,6 +4,6 @@
   "private": true,
   "scripts": {
     "start": "npx --yes serve .",
-    "check": "node --check games.js && node --check cards.js && node --check card-rooms.js && node --check jqka.js && node --check app.js && node --check visual-style.js"
+    "check": "node --check games.js && node --check cards.js && node --check card-rooms.js && node --check jqka.js && node --check ulartangga.js && node --check app.js && node --check visual-style.js"
   }
 }

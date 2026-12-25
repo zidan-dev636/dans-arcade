@@ -48,8 +48,8 @@ h1,h2,.tabs button,.scores b,.primary{font-family:Orbitron,Rajdhani,Inter,sans-s
 /* Layout: no music player, games use the full width */
 .top,.layout{max-width:1180px}
 .layout{grid-template-columns:minmax(0,1fr)}
-#tabs{grid-template-columns:repeat(8,minmax(0,1fr))}
-@media(max-width:950px){#tabs{grid-template-columns:repeat(4,minmax(0,1fr))}}
+#tabs{grid-template-columns:repeat(9,minmax(0,1fr))}
+@media(max-width:950px){#tabs{grid-template-columns:repeat(3,minmax(0,1fr))}}
 
 /* Header */
 .top{border-bottom:1px solid #ff2ea64d;background:linear-gradient(90deg,#7c3aed14,#ff2ea60d,transparent)}
@@ -161,3 +161,26 @@ dialog::backdrop{background:#07030fd9}
   button,.uno-card,.remi-card{transition:none}
   .uno-card:hover,.remi-card:not(:disabled):is(button):hover{transform:none}
 }
+
+/* Ular Tangga */
+.ut-wrap{display:grid;grid-template-columns:minmax(0,1fr) 220px;gap:16px;align-items:start}
+.ut-board{display:grid;grid-template-columns:repeat(10,minmax(0,1fr));gap:3px}
+.ut-cell{position:relative;aspect-ratio:1;background:#1b0b30;border:1px solid #3b1a5e;border-radius:6px;padding:3px;min-height:44px}
+.ut-cell.alt{background:#241040}
+.ut-cell.ladder{border-color:#22d3ee88}
+.ut-cell.snake{border-color:#ff2ea688}
+.ut-cell.finish{border-color:#ffd166;background:#2a1a08}
+.ut-num{font-size:11px;font-weight:700;color:#b79ce0}
+.ut-mark{position:absolute;right:2px;bottom:2px;font-size:11px;color:#e9d5ff}
+.ut-pawns{position:absolute;left:3px;bottom:3px;display:flex;gap:2px}
+.ut-dot{display:inline-block;width:16px;height:16px;border-radius:50%;border:2px solid #fff;box-shadow:0 0 8px #0009}
+.ut-dot.me{background:#ff2ea6}
+.ut-dot.bot{background:#22d3ee}
+.ut-side{display:grid;gap:12px;justify-items:stretch}
+.ut-legend{display:grid;gap:8px}
+.ut-chip{display:flex;align-items:center;gap:8px;padding:10px 12px;border:1px solid #4c2568;border-radius:6px;color:#d8bfff;font-weight:650}
+.ut-chip.active{border-color:var(--pink);color:#fff;background:#ff2ea61a}
+.ut-dice{font-size:72px;line-height:1;text-align:center;color:#fff;text-shadow:0 0 24px #ff2ea680}
+.ut-status{min-height:48px;margin:0;color:#e9d5ff;font-size:15px}
+.ut-side .primary,.ut-side button{min-height:44px}
+@media(max-width:760px){.ut-wrap{grid-template-columns:1fr}.ut-side{grid-template-columns:1fr auto;align-items:center}.ut-legend{grid-column:1/-1;grid-template-columns:1fr 1fr}.ut-dice{font-size:56px}.ut-cell{min-height:34px;padding:2px}.ut-num{font-size:9px}.ut-mark{font-size:9px}.ut-dot{width:12px;height:12px}}
